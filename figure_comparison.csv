@@ -1,0 +1,11 @@
+panel,group,n,median_file,median_figure,q1_file,q1_figure,q3_file,q3_figure,min_file,violin_bottom_figure,max_file,violin_top_figure,mean_file,median_agrees,box_agrees,low_file,low_label,high_file,high_label,slope_file,slope_label,points_agree
+DCP,Han,508,3.250,3.21,2.625,2.57,3.625,3.88,1.250,1.45,5.000,4.88,3.204,False,False,,,,,,,
+DCP,Minority,382,3.250,3.39,2.750,2.79,3.750,4.05,1.000,1.61,5.000,4.94,3.226,False,False,,,,,,,
+OSS,Han,508,3.400,3.39,3.000,2.79,3.800,4.04,1.400,1.61,5.000,4.93,3.381,True,False,,,,,,,
+OSS,Minority,382,3.400,3.50,3.000,2.90,4.000,4.16,1.200,1.72,5.000,5.00,3.396,False,False,,,,,,,
+SoCC,Han,508,3.250,3.23,2.750,2.56,3.750,3.89,1.250,1.44,4.750,4.89,3.228,True,False,,,,,,,
+SoCC,Minority,382,3.250,3.31,2.750,2.67,3.750,4.00,1.417,1.60,4.750,4.96,3.235,False,False,,,,,,,
+EI,Han,508,3.600,3.62,3.000,2.84,4.000,4.11,1.800,1.73,5.000,4.95,3.515,True,False,,,,,,,
+EI,Minority,382,3.600,3.77,3.000,2.95,4.000,4.22,1.400,1.83,5.000,5.01,3.484,False,False,,,,,,,
+Figure 5,Han,508,,,,,,,,,,,,,,3.044,3.05,3.726,3.73,0.4552,0.454,False
+Figure 5,Minority,382,,,,,,,,,,,,,,3.003,2.99,3.776,3.77,0.5158,0.517,False
