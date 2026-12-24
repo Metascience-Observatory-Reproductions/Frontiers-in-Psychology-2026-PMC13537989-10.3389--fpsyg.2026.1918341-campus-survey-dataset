@@ -5,7 +5,7 @@
 - Every cell of the paper's supplementary dataset (`Supplementary_Material_3_Cleaned_Dataset.csv`,
   890 respondents × 35 columns, **31,150 of 31,150 cells**) is reproduced by one short NumPy
   program seeded with `np.random.seed(999)`. Written out as CSV, its output is byte-identical to
-  the published file (apart from the byte-order mark and line endings).
+  the published file (apart from the byte-order mark).
 - The four demographic columns are `np.random.choice` draws with round probabilities. The 30
   Likert items are `round(centre + loading × latent score + normal noise + a small uniform
   shift)`, clipped to 1–5, with round constants. The attention-check item DCP_9 is the
@@ -36,7 +36,7 @@ Findings discussed in this README file are presented for informational purposes 
    Inside is `Supplementary_Material_3_Cleaned_Dataset.csv`: a header row and 890 data rows
    (lines 2–891), columns `Grade`, `Gender`, `Ethnicity`, `Province`, `DCP_1`–`DCP_9`,
    `OSS_1`–`OSS_5`, `EI_1`–`EI_5`, `SoCC_1`–`SoCC_12`. `cleaned_dataset.csv` in this repository is
-   that file unchanged except for the removed byte-order mark and Windows line endings, so you can
+   that file unchanged except for the removed byte-order mark, so you can
    check it against the original.
 2. **Get the code.**
    ```
@@ -350,7 +350,7 @@ cover the rest of the reproduction.
 | file | contents |
 |---|---|
 | `README.md` | this write-up |
-| `cleaned_dataset.csv` | the supplementary dataset, 890 rows × 35 columns, as published (byte-order mark and CR removed) |
+| `cleaned_dataset.csv` | the supplementary dataset, 890 rows × 35 columns, as published (byte-order mark removed) |
 | `replay.py` | regenerates every cell from `np.random.seed(999)`, writes `compare.csv`, exits non-zero on any mismatch |
 | `compare.csv` | row, sheet row, then published / generated / diff for each of the 35 columns |
 | `checks.py` | recomputes the paper's Tables 1–8 statistics, the attention check and the figure comparison from the file |
